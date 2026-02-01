@@ -8,7 +8,7 @@
 
 'use client';
 
-import { useState, useEffect, useCallback } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 
 const STORAGE_KEY = 'claude_countdown_phone';
 
@@ -155,6 +155,20 @@ export default function PhoneInput({ onPhoneChange, disabled }: PhoneInputProps)
           )}
         </div>
       )}
+
+      {/* A2P 10DLC Required Disclosures */}
+      <div className="mt-4 pt-4 border-t border-border">
+        <p className="text-xs text-muted-foreground leading-relaxed">
+          By entering your phone number and clicking &quot;Start Countdown,&quot; you consent to receive 
+          up to 2 automated SMS messages from Claude Code Countdown (one 5-minute warning, one at 
+          access time). Message and data rates may apply. Reply STOP to opt-out, HELP for help.
+        </p>
+        <p className="text-xs text-muted-foreground mt-2">
+          <a href="/privacy" className="underline hover:text-foreground">Privacy Policy</a>
+          {' · '}
+          <a href="/terms" className="underline hover:text-foreground">Terms of Service</a>
+        </p>
+      </div>
     </div>
   );
 }

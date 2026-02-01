@@ -8,10 +8,10 @@
 
 'use client';
 
-import { useState, useCallback } from 'react';
 import CountdownTimer from '@/components/CountdownTimer';
-import TimeInput from '@/components/TimeInput';
 import PhoneInput from '@/components/PhoneInput';
+import TimeInput from '@/components/TimeInput';
+import { useCallback, useState } from 'react';
 
 interface ScheduleResponse {
   success: boolean;
@@ -148,6 +148,11 @@ export default function Home() {
           </p>
           <p className="mt-4 text-xs">
             SMS notifications via Twilio · <a href="https://github.com/carterlasalle" className="underline hover:text-foreground">Built by Carter LaSalle</a>
+          </p>
+          <p className="mt-2 text-xs">
+            <a href="/privacy" className="underline hover:text-foreground">Privacy Policy</a>
+            {' · '}
+            <a href="/terms" className="underline hover:text-foreground">Terms of Service</a>
           </p>
         </footer>
       </div>

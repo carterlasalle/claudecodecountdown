@@ -113,16 +113,33 @@ This site is optimized for search engines with:
 src/
 ├── app/
 │   ├── api/schedule-sms/route.ts  # Twilio SMS endpoint
+│   ├── privacy/page.tsx           # Privacy Policy (A2P 10DLC compliant)
+│   ├── terms/page.tsx             # Terms of Service
 │   ├── globals.css                # Brutalist styles with oklch colors
 │   ├── layout.tsx                 # SEO metadata
 │   └── page.tsx                   # Main page
 ├── components/
 │   ├── CountdownTimer.tsx         # Countdown with JetBrains Mono
-│   ├── PhoneInput.tsx             # Phone input with caching
+│   ├── PhoneInput.tsx             # Phone input with caching + SMS consent disclosure
 │   └── TimeInput.tsx              # Time parser
 └── lib/
     └── twilio.ts                  # Twilio helper
 ```
+
+## A2P 10DLC Compliance
+
+This project includes required compliance elements for A2P 10DLC SMS messaging:
+
+- **Privacy Policy** (`/privacy`) - States mobile information is NOT shared with third parties
+- **Terms of Service** (`/terms`) - Includes SMS-specific terms
+- **Consent Disclosure** - In PhoneInput component and main page footer
+- **Required Disclosures**:
+  - Brand identification (Claude Code Countdown)
+  - Message frequency (up to 2 messages per countdown)
+  - "Message and data rates may apply"
+  - Opt-out instructions (Reply STOP)
+  - Help instructions (Reply HELP)
+  - Links to Privacy Policy and Terms of Service
 
 ## Design System
 
